@@ -1,5 +1,5 @@
 import data
-<<<<<<< HEAD
+
 movies = data.get_Movies()
 print(movies)
 print(len(movies))
@@ -39,21 +39,3 @@ print("Siffror gånger 2:")
 for number in numbers:
     print(number * 2)
     
-=======
-import diagram
-
-buu = 50
-
-my_data = data.create_data(buu)
-
-print(my_data)
-
-
-my_datalista = data.datalista ()
-print(my_datalista)
-
-number = (1, 10)
-my_fruktlista = data.fruktlista (number)
-print(my_fruktlista)
-diagram.show_histogram(my_fruktlista)
->>>>>>> a4161d68c7ee919b0c02f65dfd5ec6d37fc1a77c
